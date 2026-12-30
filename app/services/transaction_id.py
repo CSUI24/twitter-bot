@@ -5,7 +5,7 @@ from x_client_transaction.utils import generate_headers, get_ondemand_file_url, 
 
 from app.core.exceptions import TwitterConfigurationError
 
-X_HOME_URL = "https://x.com"
+X_HOME_URL = "https://x.com/i/jf/"
 
 
 def build_client_transaction(cookies: dict[str, str]) -> ClientTransaction:
